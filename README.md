@@ -1,5 +1,8 @@
 # CogitoEngine
 
+> **⚠ FROZEN AS REFERENCE (2026-12-26):** Per Ksarith's ruling "B works" (CE sunset review, Line B), CogitoEngine is frozen as a reference implementation. No reopening. The build contract (v0.2, ratified 2026-11-09) and all records are preserved as-is. Execution tracked in VibesSandbox MAINT-248.
+
+
 > *The purpose of CogitoEngine is not to make agents.*  
 > *The purpose is to make thinking assemble-able.*
 
